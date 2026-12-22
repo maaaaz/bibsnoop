@@ -19,6 +19,14 @@
 			"browser.shell.checkDefaultBrowser": {
 				"Value": false,
 				"Status": "locked"
+			},
+			"dom.security.https_only_mode": {
+				"Value": false,
+				"Status": "locked"
+			},
+			"dom.security.https_first": {
+				"Value": false,
+				"Status": "locked"
 			}
 		},
 		"AppUpdateURL": "https://localhost",
